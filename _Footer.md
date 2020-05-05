@@ -1,5 +1,4 @@
 # Il progetto in Python si appoggia al database della Regione Lombardia.
-## Nello specifico vengono utilizzati i dati rilevati dalle stazioni:
 ### 1. Elenco Stazioni
 https://www.dati.lombardia.it/Ambiente/Mappa-stazioni-qualit-dell-aria/npva-smv6
 ### 2. Elenco delle stazioni e del tipo di sensori installati
